@@ -1,2 +1,4 @@
 .DS_Store
 .zshrc_local
+.gitconfig.local
+.gitconfig.dailypay

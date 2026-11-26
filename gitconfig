@@ -1,0 +1,17 @@
+[user]
+	name = alkestian
+	email = 135126952+alkestian@users.noreply.github.com
+[core]
+	editor = nvim
+[fetch]
+	prune = true
+[push]
+	autoSetupRemote = true
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential
+[include]
+	path = ~/.gitconfig.local

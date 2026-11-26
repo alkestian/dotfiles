@@ -17,6 +17,7 @@ claude/skills/conventional-commit:$HOME/.claude/skills/conventional-commit
 claude/skills/pr-creator:$HOME/.claude/skills/pr-creator
 claude/skills/herdr:$HOME/.claude/skills/herdr
 claude/skills/pr-message:$HOME/.claude/skills/pr-message
+gitconfig:$HOME/.gitconfig
 "
 
 link_one() {
