@@ -27,6 +27,10 @@ A guideline, not a rule: adapt it to the message, and follow the user's wording 
 - Say what changed and where (commit SHA), or what was decided and why. Prefer "I think" and "we" to "you should"; use "we" for team decisions ("Think we should keep X for now").
 - Identifiers in backticks. Ticket keys as links. No customer data, tokens or secrets.
 - No em or en dashes, bullets, bold, headings or severity tags.
+- Sound like a colleague, not a report. A review body that restates what the PR does or paraphrases the ticket criteria reads as robotic; say it plainly ("Looks good to me, this is what the ticket was after").
+- Frame small inline points in the body, and do not ask a second question there. One small point: "Just the one small question, which I've left inline". A few: say there are a few small ones inline. A larger concern still gets its own inline comment, and the body's tone shifts to match it (not "looks good, just a small thing").
+- Keep the precise technical term ("unparseable", "DLQ", `m.ID`) and loosen the sentence around it. Do not swap the term for a vague word like "bad".
+- Iterate on wording in chat. Post only the final shown text, as a comment-only review with the inline comments attached.
 - When `ledger:writing` is available, follow its guidelines and run its lint (`lint.sh`) on the text before showing it.
 
 ## Kinds
