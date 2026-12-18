@@ -15,11 +15,22 @@ Built-in defaults in Neovim 0.11, not set in this config.
 | `<leader>fd` | Telescope list of all diagnostics |
 | `gra` | Code action (normal and visual). The quick-fix menu |
 | `grn` | Rename symbol |
-| `K` | Hover docs |
 | `gO` | Document symbols |
-| `<C-s>` (insert) | Signature help |
 
 Typical flow: `]d` to jump to a warning, `<C-w>d` to read it, `gra` to pick the fix.
+
+## Docs and docstrings
+
+| Keys | Action |
+|---|---|
+| `K` | Hover: signature plus doc comment for the symbol under the cursor (structs, funcs, methods, packages) |
+| `K` `K` | Press again to jump into the float, to scroll or copy. `q` or `<C-w>c` closes it |
+| `<C-s>` (insert) | Parameter help while typing a call |
+| `<leader>gd` | Jump to the definition and read the source |
+| `<C-b>` / `<C-f>` (insert) | Scroll the docs beside the completion menu |
+
+Hover only shows what the language server knows, so a symbol with no doc comment shows just its
+type. For stdlib or package docs outside the project, run `go doc <pkg>.<Symbol>` in a terminal.
 
 ## Go to (LSP)
 
