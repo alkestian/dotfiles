@@ -11,6 +11,9 @@ return {
           enable = true,
           update_root = false,
         },
+        git = {
+          ignore = false,
+        },
         view = {
           width = {
             min = 30,

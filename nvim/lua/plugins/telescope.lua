@@ -43,6 +43,9 @@ return {
         { desc = "Search current buffer" }
       )
       vim.keymap.set("n", "<leader>fd", require("telescope.builtin").diagnostics, { desc = "Telescope diagnostics" })
+      vim.keymap.set("n", "<leader>fi", function()
+        require("telescope.builtin").find_files({ no_ignore = true })
+      end, { desc = "Telescope find files (incl. gitignored)" })
     end,
   },
 }

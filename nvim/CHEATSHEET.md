@@ -3,6 +3,31 @@
 Leader is `<Space>`. Can't remember a key? `<leader>?` shows keymaps for the current buffer and
 `<leader>K` shows all of them (which-key).
 
+## Vim basics
+
+Stock Vim keys, not set in this config.
+
+| Keys | Action |
+|---|---|
+| `u` | Undo |
+| `<C-r>` | Redo |
+| `U` | Undo all changes on the last edited line |
+| `.` | Repeat the last change |
+| `:earlier 10m` / `:later 10m` | Jump back or forward in time (`:earlier 5f` for file saves) |
+| `g-` / `g+` | Walk the undo tree, including branches `u` can't reach |
+| `v` / `V` / `<C-v>` | Visual: characters / lines / block |
+| `dd` / `yy` / `p` | Delete line / yank line / paste |
+| `ciw` / `ci"` | Change the word / the text inside quotes |
+| `w` / `b` / `e` | Next word / back a word / end of word |
+| `0` / `^` / `$` | Line start / first non-blank / line end |
+| `gg` / `G` | Top / bottom of file |
+| `%` | Jump to the matching bracket |
+| `<C-d>` / `<C-u>` | Half page down / up |
+| `/` then `n` / `N` | Search, then next / previous match |
+| `*` | Search for the word under the cursor |
+
+Undo is per buffer and lost when it closes unless `undofile` is set.
+
 ## Warnings and code suggestions
 
 Built-in defaults in Neovim 0.11, not set in this config.
@@ -49,6 +74,7 @@ type. For stdlib or package docs outside the project, run `go doc <pkg>.<Symbol>
 | Keys | Action |
 |---|---|
 | `<leader>ff` | Find files |
+| `<leader>fi` | Find files including gitignored ones (e.g. AoC `input.txt`) |
 | `<leader>fg` | Live grep |
 | `<leader>fr` | Resume last search |
 | `<leader>fb` | Buffers |
@@ -88,6 +114,21 @@ type. For stdlib or package docs outside the project, run `go doc <pkg>.<Symbol>
 | `<leader>e` | Toggle file explorer |
 | `<leader>fe` | Reveal current file in explorer |
 | `<leader>o` | Focus explorer |
+
+Inside the explorer (nvim-tree defaults, `g?` lists them all):
+
+| Keys | Action |
+|---|---|
+| `a` | New file or folder (end the name with `/` for a folder, missing parents are created) |
+| `r` | Rename |
+| `d` | Delete (asks to confirm) |
+| `x` / `c` / `p` | Cut / copy / paste |
+| `<CR>` | Open |
+
+Sessions:
+
+| Keys | Action |
+|---|---|
 | `<leader>ss` | Restore session |
 | `<leader>sl` | Restore last session |
 | `<leader>sd` | Don't save session on exit |
