@@ -42,7 +42,7 @@ return {
         require("telescope.builtin").current_buffer_fuzzy_find,
         { desc = "Search current buffer" }
       )
-      vim.keymap.set("n", "<leader>fd", require("telescope.builtin").diagnostics, { desc = "Git commits" })
+      vim.keymap.set("n", "<leader>fd", require("telescope.builtin").diagnostics, { desc = "Telescope diagnostics" })
     end,
   },
 }
